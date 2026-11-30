@@ -1,0 +1,357 @@
+{
+ "name": "BuffMe",
+ "logo": "/images/logo-781j11.webp",
+ "favicon": "/images/favicon-943j11.webp",
+ "promos": [
+  "Thêm vào giỏ hàng 2.000.000 đ để được miễn phí vận chuyển",
+  "Đổi hàng miễn phí tại cửa hàng"
+ ],
+ "menu": [
+  {
+   "title": "🔥 Khuyến mãi",
+   "href": "/san-pham.html?type=1"
+  },
+  {
+   "title": "Giới thiệu",
+   "href": "/gioi-thieu-194c.html"
+  },
+  {
+   "title": "Trang điểm",
+   "href": "/trang-diem-198p.html",
+   "children": [
+    {
+     "title": "Trang điểm mặt",
+     "href": "/trang-diem-mat-202p.html"
+    },
+    {
+     "title": "Trang điểm môi",
+     "href": "/trang-diem-moi-203p.html",
+     "children": [
+      {
+       "title": "Son thỏi",
+       "href": "/son-thoi-219p.html"
+      },
+      {
+       "title": "Son bóng",
+       "href": "/son-bong-220p.html"
+      },
+      {
+       "title": "Son dưỡng môi",
+       "href": "/son-duong-moi-221p.html"
+      }
+     ]
+    },
+    {
+     "title": "Trang điểm mắt",
+     "href": "/trang-diem-vung-mat-204p.html"
+    }
+   ]
+  },
+  {
+   "title": "Dưỡng da",
+   "href": "/duong-da-199p.html",
+   "children": [
+    {
+     "title": "Dưỡng da mặt",
+     "href": "/duong-da-mat-205p.html",
+     "children": [
+      {
+       "title": "Nước cân bằng",
+       "href": "/nuoc-can-bang-214p.html"
+      },
+      {
+       "title": "Xịt khoáng",
+       "href": "/xit-khoang-215p.html"
+      },
+      {
+       "title": "Sữa dưỡng",
+       "href": "/sua-duong-216p.html"
+      },
+      {
+       "title": "Tinh chất dưỡng",
+       "href": "/tinh-chat-duong-217p.html"
+      },
+      {
+       "title": "Kem dưỡng mắt",
+       "href": "/kem-duong-mat-218p.html"
+      }
+     ]
+    },
+    {
+     "title": "Làm sạch",
+     "href": "/lam-sach-206p.html",
+     "children": [
+      {
+       "title": "Sữa rửa mặt",
+       "href": "/sua-rua-mat-211p.html"
+      },
+      {
+       "title": "Tẩy trang da mặt",
+       "href": "/tay-trang-da-mat-212p.html"
+      },
+      {
+       "title": "Tẩy tế bào chết mặt",
+       "href": "/tay-te-bao-chet-mat-213p.html"
+      }
+     ]
+    },
+    {
+     "title": "Mặt nạ",
+     "href": "/mat-na-207p.html"
+    },
+    {
+     "title": "Chống nắng",
+     "href": "/chong-nang-208p.html"
+    }
+   ]
+  },
+  {
+   "title": "Chăm sóc cơ thể",
+   "href": "/cham-soc-co-the-200p.html"
+  },
+  {
+   "title": "Thương hiệu",
+   "href": "/thuong-hieu-201p.html",
+   "children": [
+    {
+     "title": "BELIF",
+     "href": "/belif-222p.html"
+    },
+    {
+     "title": "BEYOND",
+     "href": "/beyond-223p.html"
+    },
+    {
+     "title": "CNP",
+     "href": "/cnp-224p.html"
+    },
+    {
+     "title": "DR.BELMEUR",
+     "href": "/dr-belmeur-225p.html"
+    },
+    {
+     "title": "FMGT",
+     "href": "/fmgt-226p.html"
+    },
+    {
+     "title": "FRESHIAN",
+     "href": "/freshian-227p.html"
+    },
+    {
+     "title": "THE FACE SHOP",
+     "href": "/the-face-shop-228p.html"
+    },
+    {
+     "title": "YEHWADAM",
+     "href": "/yehwadam-229p.html"
+    }
+   ]
+  },
+  {
+   "title": "Blog làm đẹp",
+   "href": "/tin-tuc.html",
+   "children": [
+    {
+     "title": "Tin khuyến mãi",
+     "href": "/tin-khuyen-mai-209n.html"
+    },
+    {
+     "title": "Tin công ty",
+     "href": "/tin-cong-ty-210n.html"
+    }
+   ]
+  },
+  {
+   "title": "Liên hệ",
+   "href": "/lien-he.html"
+  }
+ ],
+ "sidebarCategories": [
+  {
+   "title": "Trang điểm",
+   "href": "/trang-diem-198p.html",
+   "children": [
+    {
+     "title": "Trang điểm mặt",
+     "href": "/trang-diem-mat-202p.html"
+    },
+    {
+     "title": "Trang điểm môi",
+     "href": "/trang-diem-moi-203p.html"
+    },
+    {
+     "title": "Trang điểm mắt",
+     "href": "/trang-diem-vung-mat-204p.html"
+    }
+   ]
+  },
+  {
+   "title": "Dưỡng da",
+   "href": "/duong-da-199p.html",
+   "children": [
+    {
+     "title": "Dưỡng da mặt",
+     "href": "/duong-da-mat-205p.html",
+     "children": [
+      {
+       "title": "Nước cân bằng",
+       "href": "/nuoc-can-bang-214p.html"
+      },
+      {
+       "title": "Xịt khoáng",
+       "href": "/xit-khoang-215p.html"
+      },
+      {
+       "title": "Sữa dưỡng",
+       "href": "/sua-duong-216p.html"
+      },
+      {
+       "title": "Tinh chất dưỡng",
+       "href": "/tinh-chat-duong-217p.html"
+      },
+      {
+       "title": "Kem dưỡng mắt",
+       "href": "/kem-duong-mat-218p.html"
+      }
+     ]
+    },
+    {
+     "title": "Làm sạch",
+     "href": "/lam-sach-206p.html",
+     "children": [
+      {
+       "title": "Sữa rửa mặt",
+       "href": "/sua-rua-mat-211p.html"
+      },
+      {
+       "title": "Tẩy trang da mặt",
+       "href": "/tay-trang-da-mat-212p.html"
+      },
+      {
+       "title": "Tẩy tế bào chết mặt",
+       "href": "/tay-te-bao-chet-mat-213p.html"
+      }
+     ]
+    },
+    {
+     "title": "Mặt nạ",
+     "href": "/mat-na-207p.html"
+    },
+    {
+     "title": "Chống nắng",
+     "href": "/chong-nang-208p.html"
+    }
+   ]
+  },
+  {
+   "title": "Chăm sóc cơ thể",
+   "href": "/cham-soc-co-the-200p.html"
+  },
+  {
+   "title": "Thương hiệu",
+   "href": "/thuong-hieu-201p.html"
+  }
+ ],
+ "brands": [
+  "FMGT",
+  "BELIF",
+  "BEYOND",
+  "CNP",
+  "DR.BELMEUR",
+  "FRESHIAN",
+  "THE FACE SHOP",
+  "YEHWADAM"
+ ],
+ "priceRanges": [
+  {
+   "label": "Tất cả",
+   "from": 0,
+   "to": 0
+  },
+  {
+   "label": "Dưới 200k",
+   "from": 0,
+   "to": 200000
+  },
+  {
+   "label": "200k - 500k",
+   "from": 200000,
+   "to": 500000
+  },
+  {
+   "label": "500k - 1 triệu",
+   "from": 500000,
+   "to": 1000000
+  },
+  {
+   "label": "1 triệu - 2 triệu",
+   "from": 1000000,
+   "to": 2000000
+  },
+  {
+   "label": "2 triệu - 5 triệu",
+   "from": 2000000,
+   "to": 5000000
+  },
+  {
+   "label": "Trên 5 triệu",
+   "from": 5000000,
+   "to": 0
+  }
+ ],
+ "sidebarBanner": "/images/banner-ads-2-786j11.webp",
+ "benefits": [
+  "Freeship cho đơn hàng 2tr",
+  "Cam kết chính hãng 100%",
+  "7 ngày đổi/trả lỗi từ NSX",
+  "Bảo hành lên đến 5 năm"
+ ],
+ "footer": {
+  "company": "Công Ty TNHH BUFF CORP",
+  "registration": [
+   "Số ĐKKD: 0319052186, ngày cấp: 25/07/2025",
+   "Nơi cấp: Sở Kế hoạch và đầu tư TP.HCM."
+  ],
+  "columns": [
+   {
+    "title": "Về chúng tôi",
+    "links": [
+     "Giới thiệu",
+     "Liên hệ",
+     "Điều khoản sử dụng",
+     "Chính sách bảo mật",
+     "Hướng dẫn thanh toán",
+     "Chính sách đổi trả"
+    ]
+   },
+   {
+    "title": "Danh mục",
+    "links": [
+     "Chăm sóc da",
+     "Chăm sóc tóc",
+     "Chăm sóc body",
+     "Chăm sóc mặt",
+     "Nước hoa",
+     "Phụ kiện"
+    ]
+   }
+  ],
+  "socialTitle": "Kết nối với chúng tôi",
+  "bctImage": "/images/logo-da-thong-bao-bo-cong-thuong-796j11.webp",
+  "copyright": "Copyright© 2026 - Designed By Buff Corp"
+ },
+ "contact": {
+  "phone": "0859571638",
+  "phoneDisplay": "0859.571.638",
+  "email": "nad.duyna@gmail.com",
+  "zalo": "https://zalo.me/0859571638",
+  "facebook": "https://www.facebook.com/Saccapabha",
+  "address": "TP. Hồ Chí Minh",
+  "lat": 10.8760099,
+  "lng": 106.6060001,
+  "hours": [
+   "Thứ 2 - Thứ 7: 8:00 - 17:30",
+   "Chủ nhật: 8:00 - 12:00"
+  ]
+ }
+}
