@@ -1,0 +1,121 @@
+{
+ "banners": [
+  "/images/banner-2-790j11.webp",
+  "/images/banner-3-785j11.webp",
+  "/images/banner-1-783j11.webp"
+ ],
+ "partners": [
+  {
+   "href": "/the-face-shop-228p.html",
+   "image": "/images/logo-the-face-shop-941j11.webp"
+  },
+  {
+   "href": "/belif-222p.html",
+   "image": "/images/logo-belif-940j11.webp"
+  },
+  {
+   "href": "/cnp-224p.html",
+   "image": "/images/logo-cnp-939j11.webp"
+  },
+  {
+   "href": "/dr-belmeur-225p.html",
+   "image": "/images/logo-belmeur-938j11.webp"
+  },
+  {
+   "href": "/beyond-223p.html",
+   "image": "/images/logo-beyound-937j11.webp"
+  },
+  {
+   "href": "/yehwadam-229p.html",
+   "image": "/images/logo-yehwadam-936j11.webp"
+  },
+  {
+   "href": "/freshian-227p.html",
+   "image": "/images/logo-freshian-935j11.webp"
+  },
+  {
+   "href": "/fmgt-226p.html",
+   "image": "/images/logo-fmgt-934j11.webp"
+  }
+ ],
+ "trending": {
+  "title": "Đang thịnh hành",
+  "desc": "Khám phá các sản phẩm được yêu thích nhất hiện nay",
+  "items": [
+   {
+    "title": "Toners",
+    "image": "/images/category-1-793j11.webp"
+   },
+   {
+    "title": "Mặt nạ",
+    "image": "/images/category-2-791j11.webp"
+   },
+   {
+    "title": "Dưỡng da",
+    "image": "/images/category-3-794j11.webp"
+   },
+   {
+    "title": "Body care",
+    "image": "/images/category-4-795j11.webp"
+   },
+   {
+    "title": "Nước tẩy trang",
+    "image": "/images/category-5-792j11.webp"
+   }
+  ]
+ },
+ "featured": {
+  "title": "Sản phẩm nổi bật",
+  "more": null,
+  "background": null,
+  "productIds": [
+   78,
+   73,
+   72,
+   68,
+   67,
+   66
+  ]
+ },
+ "adsBanners": [
+  "/images/banner-ads-2-786j11.webp",
+  "/images/banner-ads-3-789j11.webp",
+  "/images/banner-ads-4-787j11.webp",
+  "/images/banner-ads-1-784j11.webp"
+ ],
+ "skincare": {
+  "title": "Sản phẩm dưỡng da",
+  "more": "/duong-da-199p.html",
+  "background": null,
+  "productIds": [
+   78,
+   77,
+   76,
+   73,
+   72,
+   71,
+   70,
+   69,
+   68,
+   67
+  ]
+ },
+ "sunscreen": {
+  "title": "TOP KEM CHỐNG NẮNG BÁN CHẠY <br class=\"d-none d-xl-inline\"/> BẢO VỆ DA TOÀN DIỆN",
+  "more": "/chong-nang-208p.html",
+  "background": "/images/banner-product-1-788j11.webp",
+  "productIds": [
+   78,
+   68,
+   67,
+   66
+  ]
+ },
+ "newsTitle": "Tin tức mới",
+ "newsSlugs": [
+  "lan-da-cua-ban-da-san-sang-don-he-83a",
+  "top-sua-rua-mat-khong-gay-kho-da-danh-cho-mua-he-2026-82a",
+  "top-5-cong-thuc-mat-na-trang-da-cho-mua-he-81a",
+  "10-bi-quyet-lam-dep-da-tu-cac-nguyen-lieu-an-toan-lanh-tinh-80a"
+ ]
+}

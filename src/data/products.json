@@ -1,0 +1,692 @@
+{
+ "cards": [
+  {
+   "id": 78,
+   "slug": "kem-chong-nang-ngua-lao-hoa-lam-min-lo-chan-long-yehwadam-silky-skin-sun-blur-spf50-pa-50ml-78",
+   "name": "Kem Chống Nắng Ngừa Lão Hóa, Làm Mịn Lỗ Chân Lông Yehwadam Silky Skin Sun Blur SPF50+ PA++++ 50ml",
+   "image": "/images/kem-chong-nang-ngua-lao-hoa-lam-min-lo-chan-long-yehwadam-silky-skin-sun-blur-spf50-pa-50ml-960j11x4.webp",
+   "price": 499000,
+   "oldPrice": null,
+   "isNew": false,
+   "hot": false,
+   "discount": null,
+   "cloned": true,
+   "brand": "YEHWADAM"
+  },
+  {
+   "id": 77,
+   "slug": "sua-tay-trang-lam-sang-da-rice-water-bright-facial-cleansing-lotion-200ml-77",
+   "name": "Sữa Tẩy Trang Làm Sáng Da Rice Water Bright Facial Cleansing Lotion 200Ml",
+   "image": "/images/sua-tay-trang-lam-sang-da-rice-water-bright-facial-cleansing-lotion-200ml-952j11x4.webp",
+   "price": 349000,
+   "oldPrice": null,
+   "isNew": false,
+   "hot": false,
+   "discount": null,
+   "cloned": true,
+   "brand": "THE FACE SHOP"
+  },
+  {
+   "id": 76,
+   "slug": "xit-khoang-dr-belmeur-khoe-da-mun-clarifying-soothing-mist-100ml-76",
+   "name": "Xịt khoáng Dr.Belmeur Khỏe Da Mụn Clarifying Soothing Mist 100ml",
+   "image": "/images/xit-khoang-dr-belmeur-khoe-da-mun-clarifying-soothing-mist-100ml-948j11x4.webp",
+   "price": 469000,
+   "oldPrice": 938000,
+   "isNew": false,
+   "hot": false,
+   "discount": "-50%",
+   "cloned": true,
+   "brand": "DR.BELMEUR"
+  },
+  {
+   "id": 75,
+   "slug": "fmgt-son-thoi-cang-bong-tu-nhien-new-bold-sheer-glow-lipstick-3-5g-75",
+   "name": "[FMGT] Son Thỏi Căng Bóng Tự Nhiên New Bold Sheer Glow Lipstick 3.5g",
+   "image": "/images/fmgt-son-thoi-cang-bong-tu-nhien-new-bold-sheer-glow-lipstick-3-5g-920j11x4.webp",
+   "price": 454000,
+   "oldPrice": 649000,
+   "isNew": false,
+   "hot": false,
+   "discount": "-30%",
+   "cloned": false,
+   "brand": "FMGT"
+  },
+  {
+   "id": 74,
+   "slug": "son-thoi-freshian-thuan-chay-min-moi-sensual-vegan-lipstick-blur-3-3g-74",
+   "name": "Son Thỏi Freshian Thuần Chay Mịn Môi Sensual Vegan Lipstick Blur 3.3g",
+   "image": "/images/son-thoi-freshian-thuan-chay-min-moi-sensual-vegan-lipstick-blur-3-3g-906j11x4.webp",
+   "price": 569000,
+   "oldPrice": null,
+   "isNew": false,
+   "hot": false,
+   "discount": null,
+   "cloned": false,
+   "brand": "FRESHIAN"
+  },
+  {
+   "id": 73,
+   "slug": "kem-chong-nang-dr-belmeur-bao-ve-lam-diu-da-uv-derma-zinc-100-mineral-sun-cream-spf-50-pa-50ml-73",
+   "name": "Kem Chống Nắng Dr.Belmeur Bảo Vệ Làm Dịu Da Uv Derma Zinc 100 Mineral Sun Cream Spf 50+ Pa++++ 50ml",
+   "image": "/images/kem-chong-nang-dr-belmeur-bao-ve-lam-diu-da-uv-derma-zinc-100-mineral-sun-cream-spf-50-pa-50ml-887j11x4.webp",
+   "price": 538000,
+   "oldPrice": 769000,
+   "isNew": true,
+   "hot": false,
+   "discount": "-30%",
+   "cloned": true,
+   "brand": "DR.BELMEUR"
+  },
+  {
+   "id": 72,
+   "slug": "tinh-chat-chong-nang-thuan-chay-ngua-lao-hoa-the-therapy-vegan-moisturizing-sun-serum-spf50-pa-72",
+   "name": "Tinh Chất Chống Nắng Thuần Chay Ngừa Lão Hóa The Therapy Vegan Moisturizing Sun Serum Spf50+ Pa++++",
+   "image": "/images/tinh-chat-chong-nang-thuan-chay-ngua-lao-hoa-the-therapy-vegan-moisturizing-sun-serum-spf50-pa-875j11x4.webp",
+   "price": 299000,
+   "oldPrice": 329000,
+   "isNew": true,
+   "hot": false,
+   "discount": "-9%",
+   "cloned": true,
+   "brand": "THE FACE SHOP"
+  },
+  {
+   "id": 71,
+   "slug": "sua-rua-mat-lam-sach-da-rice-water-bright-cleansing-foam-300ml-71",
+   "name": "Sữa Rửa Mặt Làm Sạch Da Rice Water Bright Cleansing Foam 300ml",
+   "image": "/images/sua-rua-mat-lam-sach-da-rice-water-bright-cleansing-foam-300ml-864j11x4.webp",
+   "price": 449000,
+   "oldPrice": 843000,
+   "isNew": false,
+   "hot": false,
+   "discount": "-46%",
+   "cloned": true,
+   "brand": "THE FACE SHOP"
+  },
+  {
+   "id": 70,
+   "slug": "sua-rua-mat-lam-mem-min-da-jeju-aloe-fresh-soothing-foam-cleanser-150ml-70",
+   "name": "Sữa Rửa Mặt Làm Mềm Mịn Da Jeju Aloe Fresh Soothing Foam Cleanser 150ml",
+   "image": "/images/sua-rua-mat-lam-mem-min-da-jeju-aloe-fresh-soothing-foam-cleanser-150ml-859j11x4.webp",
+   "price": 199000,
+   "oldPrice": null,
+   "isNew": false,
+   "hot": false,
+   "discount": null,
+   "cloned": true,
+   "brand": "THE FACE SHOP"
+  },
+  {
+   "id": 69,
+   "slug": "sua-rua-mat-yehwadam-lam-sach-ngua-lao-hoa-da-hwansaenggo-serum-infused-foaming-cleanser-150ml-69",
+   "name": "Sữa Rửa Mặt Yehwadam Làm Sạch Ngừa Lão Hóa Da Hwansaenggo Serum Infused Foaming Cleanser 150ml",
+   "image": "/images/sua-rua-mat-yehwadam-lam-sach-ngua-lao-hoa-da-hwansaenggo-serum-infused-foaming-cleanser-150ml-850j11x4.webp",
+   "price": 799000,
+   "oldPrice": 1568000,
+   "isNew": false,
+   "hot": false,
+   "discount": "-49%",
+   "cloned": false,
+   "brand": "YEHWADAM"
+  },
+  {
+   "id": 68,
+   "slug": "kem-chong-nang-lau-troi-natural-sun-eco-power-long-lasting-sun-cream-spf50-pa-68",
+   "name": "Kem Chống Nắng Lâu Trôi Natural Sun Eco Power Long-Lasting Sun Cream SPF50+ PA+++",
+   "image": "/images/kem-chong-nang-lau-troi-natural-sun-eco-power-long-lasting-sun-cream-spf50-pa-842j11x4.webp",
+   "price": 279000,
+   "oldPrice": 558000,
+   "isNew": false,
+   "hot": false,
+   "discount": "-50%",
+   "cloned": true,
+   "brand": "THE FACE SHOP"
+  },
+  {
+   "id": 67,
+   "slug": "kem-chong-nang-nang-tone-da-power-long-lasting-pink-tone-up-sun-cream-spf50-pa-50ml-67",
+   "name": "Kem Chống Nắng Nâng Tone Da Power Long Lasting Pink Tone Up Sun Cream Spf50+ Pa++++ 50ml",
+   "image": "/images/kem-chong-nang-nang-tone-da-power-long-lasting-pink-tone-up-sun-cream-spf50-pa-50ml-834j11x4.webp",
+   "price": 735000,
+   "oldPrice": 1470000,
+   "isNew": false,
+   "hot": false,
+   "discount": "-50%",
+   "cloned": true,
+   "brand": "THE FACE SHOP"
+  },
+  {
+   "id": 66,
+   "slug": "sap-chong-nang-power-long-lasting-sunscreen-stick-spf50-pa-18g-66",
+   "name": "Sáp Chống Nắng Power Long-Lasting Sunscreen Stick Spf50+ Pa++++ (18g)",
+   "image": "/images/sap-chong-nang-power-long-lasting-sunscreen-stick-spf50-pa-18g-825j11x4.webp",
+   "price": 799000,
+   "oldPrice": 1568000,
+   "isNew": false,
+   "hot": false,
+   "discount": "-49%",
+   "cloned": true,
+   "brand": "DR.BELMEUR"
+  }
+ ],
+ "details": {
+  "kem-chong-nang-dr-belmeur-bao-ve-lam-diu-da-uv-derma-zinc-100-mineral-sun-cream-spf-50-pa-50ml-73": {
+   "name": "Kem Chống Nắng Dr.Belmeur Bảo Vệ Làm Dịu Da Uv Derma Zinc 100 Mineral Sun Cream Spf 50+ Pa++++ 50ml",
+   "gallery": [
+    "/images/kem-chong-nang-drbelmeur-bao-ve-lam-diu-da-uv-derma-zinc-100-mineral-sun-cream-spf-50-pa-50ml-2-887j11.webp",
+    "/images/kem-chong-nang-drbelmeur-bao-ve-lam-diu-da-uv-derma-zinc-100-mineral-sun-cream-spf-50-pa-50ml-1-888j11.webp",
+    "/images/kem-chong-nang-drbelmeur-bao-ve-lam-diu-da-uv-derma-zinc-100-mineral-sun-cream-spf-50-pa-50ml-3-886j11.webp",
+    "/images/kem-chong-nang-drbelmeur-bao-ve-lam-diu-da-uv-derma-zinc-100-mineral-sun-cream-spf-50-pa-50ml-4-885j11.webp"
+   ],
+   "ratingCount": 1,
+   "code": "SP00008",
+   "origin": "Hàn Quốc",
+   "summaryHtml": "<p><span>- <strong>ZINC 100:</strong> giảm tiết dầu và cải thiện tình trạng viêm nhiễm, thúc đẩy tăng sinh collagen giúp da căng mịn, khỏe mạnh.</span></p> <p><span>- <strong>Madecassoside</strong>: Hạn chế suy giảm lượng collagen mỗi ngày, bảo vệ da khỏi các tác nhân gây hại từ môi trường.</span></p> <p><span>- <strong>Sarcosine</strong>: Đây là một dẫn xuất axit amin tăng cường khả năng thẩm thấu của các thành phần khác.</span></p>",
+   "policy": [
+    "Đổi/trả hàng trong <b>7 ngày</b>",
+    "<b>Miễn phí giao hàng</b> 24h",
+    "Cam kết <b>hàng chính hãng</b>"
+   ],
+   "html": "<p><img alt=\"\" src=\"/images/kem-chong-nang-drbelmeur-bao-ve-lam-diu-da-uv-derma-zinc-100-mineral-sun-cream-spf-50-pa-50ml-2-887j11.webp\" style=\"width: 1200px;\"/></p> <p><span><b>Dòng chống nắng:</b> Kem chống nắng vật lý Kem chống nắng Spf 50+ Pa++++ có khả năng bảo vệ làn da khỏi các tia UV với thành phần vô cơ ZINC 100, ngừa phản của tia cực tím ngay từ đầu. Được bào chế với các thành phần dưỡng da Madecassoside, Sarcosine, AMEA và PEMA giúp làm dịu làn da bị kích ứng, chịu sự tác động của ánh nắng, tác nhân gây hại từ môi trường.</span></p> <p><span>Đặc biệt, kem chống nắng được sản xuất với công thức độc quyền Uv Derma Zinc 100 bao gồm vitamin E, Zinc Oxid, Calamine giúp làm dịu da, làm khỏe làn da do kích ứng, cháy nắng.</span></p> <h2 class=\"head-black\">Thành phần chính</h2> <p><span>- ZINC 100: giảm tiết dầu và cải thiện tình trạng viêm nhiễm, thúc đẩy tăng sinh collagen giúp da căng mịn, khỏe mạnh.</span></p> <p><span>- Madecassoside: Hạn chế suy giảm lượng collagen mỗi ngày, bảo vệ da khỏi các tác nhân gây hại từ môi trường.</span></p> <p><span>- Sarcosine: Đây là một dẫn xuất axit amin tăng cường khả năng thẩm thấu của các thành phần khác.</span></p> <h2 class=\"head-black\">Ưu điểm nổi bật</h2> <p><span>- Bảo vệ da tránh khỏi các tia nắng gây hại, ánh sáng xanh, ô nhiễm từ môi trường.</span></p> <p><span>- Tăng cường dưỡng chất giúp da săn chắc, đàn hồi.</span></p> <p><span>- Giảm thiểu sự hình thành nếp nhăn mang lại làn da căng bóng, mịn màng.</span></p> <p><span>- Tăng cường đề kháng giúp da khỏe khoắn, rạng rỡ hơn.</span></p> <p><span>- Cấp ẩm, làm giảm thiểu khô da, bong tróc.</span></p> <p><span>- Kết cấu kem chống nắng mỏng nhẹ, thấm nhanh, không gây bết dính trên da.</span></p> <p><span>- Màng khoáng vật lý lành tính, dịu nhẹ giúp bảo vệ da mụn, nhạy cảm.</span></p> <h2 class=\"head-black\">Hướng dẫn sử dụng</h2> <p><span>Thoa một lượng kem chống nắng Dr.Belmeur Uv Derma Zinc 100 Mineral Sun Cream Spf 50+ Pa++++ vừa đủ lên da trước khi ra ngoài đường khoảng 20 phút.</span></p>",
+   "breadcrumb": [
+    {
+     "title": "Trang chủ",
+     "href": "/"
+    },
+    {
+     "title": "Sản phẩm",
+     "href": "/san-pham.html"
+    },
+    {
+     "title": "Dưỡng da",
+     "href": "/duong-da-199p.html"
+    },
+    {
+     "title": "Chống nắng",
+     "href": "/chong-nang-208p.html"
+    },
+    {
+     "title": "Kem Chống Nắng Dr.Belmeur Bảo Vệ Làm Dịu Da Uv Derma Zinc 100 Mineral Sun Cream Spf 50+ Pa++++ 50ml",
+     "href": "/kem-chong-nang-dr-belmeur-bao-ve-lam-diu-da-uv-derma-zinc-100-mineral-sun-cream-spf-50-pa-50ml-73.html"
+    }
+   ],
+   "related": [
+    78,
+    72,
+    68,
+    67,
+    66
+   ]
+  },
+  "kem-chong-nang-lau-troi-natural-sun-eco-power-long-lasting-sun-cream-spf50-pa-68": {
+   "name": "Kem Chống Nắng Lâu Trôi Natural Sun Eco Power Long-Lasting Sun Cream SPF50+ PA+++",
+   "gallery": [
+    "/images/kem-chong-nang-lau-troi-natural-sun-eco-power-long-lasting-sun-cream-spf50-pa-6-842j11.webp",
+    "/images/kem-chong-nang-lau-troi-natural-sun-eco-power-long-lasting-sun-cream-spf50-pa-8-847j11.webp",
+    "/images/kem-chong-nang-lau-troi-natural-sun-eco-power-long-lasting-sun-cream-spf50-pa-1-846j11.webp",
+    "/images/kem-chong-nang-lau-troi-natural-sun-eco-power-long-lasting-sun-cream-spf50-pa-5-848j11.webp",
+    "/images/kem-chong-nang-lau-troi-natural-sun-eco-power-long-lasting-sun-cream-spf50-pa-3-845j11.webp",
+    "/images/kem-chong-nang-lau-troi-natural-sun-eco-power-long-lasting-sun-cream-spf50-pa-2-844j11.webp",
+    "/images/kem-chong-nang-lau-troi-natural-sun-eco-power-long-lasting-sun-cream-spf50-pa-4-843j11.webp"
+   ],
+   "ratingCount": 2,
+   "code": "SP00003",
+   "origin": "",
+   "summaryHtml": "",
+   "policy": [
+    "Đổi/trả hàng trong <b>7 ngày</b>",
+    "<b>Miễn phí giao hàng</b> 24h",
+    "Cam kết <b>hàng chính hãng</b>"
+   ],
+   "html": "<p><strong><img alt=\"\" src=\"/images/kem-chong-nang-lau-troi-natural-sun-eco-power-long-lasting-sun-cream-spf50-pa-1-846j11.webp\" style=\"width: 1200px;\"/></strong></p> <p><strong>Lưu ý:</strong> kem chống nắng mẫu cũ, mẫu mới sẽ được giao ngẫu nhiên</p> <p style=\"text-align:center;\"><img alt=\"\" src=\"/images/kem-chong-nang-lau-troi-natural-sun-eco-power-long-lasting-sun-cream-spf50-pa-5-848j11.webp\"/></p> <p style=\"text-align:center;\"><img alt=\"\" src=\"/images/kem-chong-nang-lau-troi-natural-sun-eco-power-long-lasting-sun-cream-spf50-pa-3-845j11.webp\"/></p> <p style=\"text-align:center;\"><img alt=\"\" src=\"/images/kem-chong-nang-lau-troi-natural-sun-eco-power-long-lasting-sun-cream-spf50-pa-2-844j11.webp\"/></p> <p style=\"text-align:center;\"><img alt=\"\" src=\"/images/kem-chong-nang-lau-troi-natural-sun-eco-power-long-lasting-sun-cream-spf50-pa-4-843j11.webp\"/></p> <p style=\"text-align:center;\"><img alt=\"\" src=\"/images/kem-chong-nang-lau-troi-natural-sun-eco-power-long-lasting-sun-cream-spf50-pa-6-842j11.webp\"/></p> <p><br/> Natural sun ECO power long-lasting sun cream SPF50+ PA+++ là kem chống nắng vật lý lai hóa học đa năng được yêu thích nhất tại The Face Shop. Sản phẩm vừa chống nắng bảo vệ da tối đa nhờ chỉ số SPF50+, vừa có thể sử dụng làm kem lót trang điểm hoàn hảo.Hơn thế, kem chống nắng natural sun có khả năng kháng nước, dầu nhờn. Ngăn được cả 2 tia UVA và UVB, giảm thiểu tình trạng sạm da. Kem có kết cấu nhẹ, màu da tự nhiên, thoa lên da thẩm thấu nhanh không gây bết dính. Đồng thời giúp điều chỉnh sắc màu da mịn tự nhiên.<br/> So về độ an toàn thì đây là dòng kem chống nắng thân thiện với mọi loại da. Chiết xuất hoàn toàn từ thành phần tự nhiên, nổi trội là mầm hoa hướng dương, tất cả đã được chứng nhận an toàn bởi ECO-CERT.<br/> Ưu điểm vượt trội của kem chống nắng Natural sun ECO power long-lasting sun cream<br/> √ Kem chống nắng có khả năng chịu nước lâu dài<br/> √ Chống nắng tia UVA và UVB.<br/> √ Chiết xuất tự nhiên được chứng nhận Eco-Cert<br/> √ Chức năng 2 trong 1. Vừa chống nắng vừa là kem lót trang điểm<br/> √ Hiệu chỉnh tông màu da và che mờ khuyết điểm<br/> √ Kem mỏng thẩm thấu nhanh, không bị bết dính<br/> √ Giàu dưỡng ẩm ngừa mất nước dưới nắng nóng<br/> √ Không có thành phần nguồn gốc động vật<br/> √ Công thức không có thành phần Paraben và Phenoxyethanol</p> <h2 class=\"head-black\">Hướng dẫn sử dụng</h2> <p>Thoa một lượng vừa đủ kem chống nắng Natural sun ECO power long-lasting sun cream SPF50+ PA+++ lên mặt và cổ ở giai đoạn cuối của chăm sóc da, trước khi trang điểm.<br/> Lưu ý khi sử dụng kem chống nắng<br/> - Thoa kem 30 phút trước khi ra ngoài nắng. Thoa lại sau 2 giờ nếu hoạt động ngoài trời.<br/> - Hạn chế tiếp xúc với ánh nắng trong khung giờ từ 10h sáng đến 2 giờ chiều.<br/> - Kết hợp mặc áo khoác, nón và đeo kính râm khi đi ngoài nắng.<br/> - Trẻ em dưới 6 tháng tuổi nên hỏi ý kiến bác sĩ trước khi sử dụng</p>",
+   "breadcrumb": [
+    {
+     "title": "Trang chủ",
+     "href": "/"
+    },
+    {
+     "title": "Sản phẩm",
+     "href": "/san-pham.html"
+    },
+    {
+     "title": "Dưỡng da",
+     "href": "/duong-da-199p.html"
+    },
+    {
+     "title": "Chống nắng",
+     "href": "/chong-nang-208p.html"
+    },
+    {
+     "title": "Kem Chống Nắng Lâu Trôi Natural Sun Eco Power Long-Lasting Sun Cream SPF50+ PA+++",
+     "href": "/kem-chong-nang-lau-troi-natural-sun-eco-power-long-lasting-sun-cream-spf50-pa-68.html"
+    }
+   ],
+   "related": [
+    78,
+    73,
+    72,
+    67,
+    66
+   ]
+  },
+  "kem-chong-nang-nang-tone-da-power-long-lasting-pink-tone-up-sun-cream-spf50-pa-50ml-67": {
+   "name": "Kem Chống Nắng Nâng Tone Da Power Long Lasting Pink Tone Up Sun Cream Spf50+ Pa++++ 50ml",
+   "gallery": [
+    "/images/kem-chong-nang-nang-tone-da-power-long-lasting-pink-tone-up-sun-cream-spf50-pa-50ml-10-834j11.webp",
+    "/images/kem-chong-nang-nang-tone-da-power-long-lasting-pink-tone-up-sun-cream-spf50-pa-50ml-1-837j11.webp",
+    "/images/kem-chong-nang-nang-tone-da-power-long-lasting-pink-tone-up-sun-cream-spf50-pa-50ml-7-840j11.webp",
+    "/images/kem-chong-nang-nang-tone-da-power-long-lasting-pink-tone-up-sun-cream-spf50-pa-50ml-9-838j11.webp",
+    "/images/kem-chong-nang-nang-tone-da-power-long-lasting-pink-tone-up-sun-cream-spf50-pa-50ml-3-836j11.webp",
+    "/images/kem-chong-nang-nang-tone-da-power-long-lasting-pink-tone-up-sun-cream-spf50-pa-50ml-4-835j11.webp",
+    "/images/kem-chong-nang-nang-tone-da-power-long-lasting-pink-tone-up-sun-cream-spf50-pa-50ml-8-833j11.webp",
+    "/images/kem-chong-nang-nang-tone-da-power-long-lasting-pink-tone-up-sun-cream-spf50-pa-50ml-6-832j11.webp",
+    "/images/kem-chong-nang-nang-tone-da-power-long-lasting-pink-tone-up-sun-cream-spf50-pa-50ml-5-831j11.webp"
+   ],
+   "ratingCount": 1,
+   "code": "SP00002",
+   "origin": "",
+   "summaryHtml": "",
+   "policy": [
+    "Đổi/trả hàng trong <b>7 ngày</b>",
+    "<b>Miễn phí giao hàng</b> 24h",
+    "Cam kết <b>hàng chính hãng</b>"
+   ],
+   "html": "<p><img alt=\"\" src=\"/images/kem-chong-nang-nang-tone-da-power-long-lasting-pink-tone-up-sun-cream-spf50-pa-50ml-2-839j11.webp\" style=\"width: 1200px;\"/></p> <p><strong>Lưu ý</strong>: kem chống nắng mẫu cũ, mẫu mới sẽ được giao ngẫu nhiên</p> <p>Dòng chống nắng: Kem chống nắng vật lý lai hóa học. Kem chống nắng Power Long Lasting Pink Tone Up Sun Cream có màu hồng tự nhiên giúp bảo vệ làn da mạnh mẽ khỏi tác hại của ánh nắng mặt trời. Đồng thời hỗ trợ nâng tông và làm đều màu da, mang lại làn da hồng hào đầy sức sống.</p> <h2 class=\"head-black\"><img alt=\"\" src=\"/images/kem-chong-nang-nang-tone-da-power-long-lasting-pink-tone-up-sun-cream-spf50-pa-50ml-6-832j11.webp\" style=\"width: 1200px;\"/></h2> <h2 class=\"head-black\">Điểm nổi bật của kem chống nắng Powerr Long Lasting Pink Tone Up Sun Cream</h2> <p>- Kem chống nắng màu hồng nhạt với chức năng trang điểm giúp nâng tone màu da</p> <p>- Chỉ số bảo vệ da cao (SPF50+, PA++++) giúp chống tia UVA, UVB ngừa da sạm nám.</p> <p>- Khả năng dưỡng sáng từ thành phần Niacinamide giúp cải thiện nếp nhăn và nâng tông màu da.</p> <p>- Công thức kem mỏng nhẹ, không thấm nước, phù hợp sử dụng hằng ngày mà không gây kích ứng da.</p> <p>- Power Long Lasting Pink Tone Up Sun Cream hiệu chỉnh tông da đều màu &amp; rạng rỡ.</p> <p><strong>Đối tượng sử dụng: </strong>những làn da xanh xao, không đều màu.</p> <h2 class=\"head-black\">Hướng dẫn sử dụng Power Long Lasting Pink Tone Up Sun Cream</h2> <p>Sử dụng vào ban ngày, trước khi ra ngoài nắng khoảng 15-30ph. Lấy một lượng kem vừa đủ (2-3 hạt đậu đen) ra mu bàn tay rồi thoa đều lên mặt.</p>",
+   "breadcrumb": [
+    {
+     "title": "Trang chủ",
+     "href": "/"
+    },
+    {
+     "title": "Sản phẩm",
+     "href": "/san-pham.html"
+    },
+    {
+     "title": "Dưỡng da",
+     "href": "/duong-da-199p.html"
+    },
+    {
+     "title": "Chống nắng",
+     "href": "/chong-nang-208p.html"
+    },
+    {
+     "title": "Kem Chống Nắng Nâng Tone Da Power Long Lasting Pink Tone Up Sun Cream Spf50+ Pa++++ 50ml",
+     "href": "/kem-chong-nang-nang-tone-da-power-long-lasting-pink-tone-up-sun-cream-spf50-pa-50ml-67.html"
+    }
+   ],
+   "related": [
+    78,
+    73,
+    72,
+    68,
+    66
+   ]
+  },
+  "kem-chong-nang-ngua-lao-hoa-lam-min-lo-chan-long-yehwadam-silky-skin-sun-blur-spf50-pa-50ml-78": {
+   "name": "Kem Chống Nắng Ngừa Lão Hóa, Làm Mịn Lỗ Chân Lông Yehwadam Silky Skin Sun Blur SPF50+ PA++++ 50ml",
+   "gallery": [
+    "/images/kem-chong-nang-ngua-lao-hoa-lam-min-lo-chan-long-yehwadam-silky-skin-sun-blur-spf50-pa-50ml-6-960j11.webp",
+    "/images/kem-chong-nang-ngua-lao-hoa-lam-min-lo-chan-long-yehwadam-silky-skin-sun-blur-spf50-pa-50ml-2-961j11.webp",
+    "/images/kem-chong-nang-ngua-lao-hoa-lam-min-lo-chan-long-yehwadam-silky-skin-sun-blur-spf50-pa-50ml-5-959j11.webp",
+    "/images/kem-chong-nang-ngua-lao-hoa-lam-min-lo-chan-long-yehwadam-silky-skin-sun-blur-spf50-pa-50ml-7-958j11.webp",
+    "/images/kem-chong-nang-ngua-lao-hoa-lam-min-lo-chan-long-yehwadam-silky-skin-sun-blur-spf50-pa-50ml-4-957j11.webp",
+    "/images/kem-chong-nang-ngua-lao-hoa-lam-min-lo-chan-long-yehwadam-silky-skin-sun-blur-spf50-pa-50ml-3-955j11.webp",
+    "/images/kem-chong-nang-ngua-lao-hoa-lam-min-lo-chan-long-yehwadam-silky-skin-sun-blur-spf50-pa-50ml-1-956j11.webp"
+   ],
+   "ratingCount": 1,
+   "code": "",
+   "origin": "",
+   "summaryHtml": "<p>Kem chống nắng <span>Yehwadam Silky Skin Sun Blur SPF50+ PA++++ </span>là dòng chống nắng kết hợp công nghệ chống nắng hiện đại cùng tinh túy thảo mộc Đông y.</p>",
+   "policy": [
+    "Đổi/trả hàng trong <b>7 ngày</b>",
+    "<b>Miễn phí giao hàng</b> 24h",
+    "Cam kết <b>hàng chính hãng</b>"
+   ],
+   "html": "<p>Kem chống nắng <span>Yehwadam Silky Skin Sun Blur SPF50+ PA++++ </span>là dòng chống nắng kết hợp công nghệ chống nắng hiện đại cùng tinh túy thảo mộc Đông y. Sản phẩm không chỉ giúp bảo vệ da trước tác hại của tia UV mà còn mang lại hiệu ứng làm mịn và làm đều màu da tự nhiên. Kết cấu mỏng nhẹ, hiệu ứng “blur” giúp che phủ nhẹ lỗ chân lông và khuyết điểm, mang lại lớp nền mềm mại, mịn màng suốt ngày dài.</p> <p><span>Thành phần chính: </span>Chiết xuất thảo mộc Yehwadam, chiết xuất bạch sâm, chiết xuất hoa mẫu hoa mẫu đơn,...</p> <p><span>Làn da sử dụng:</span> mọi loại da. Da cần lớp chống nắng kiêm hiệu ứng làm mịn trước khi trang điểm.</p> <h2 class=\"head-black\">Ưu điểm nổi bật</h2> <ul> <li>Kết cấu mỏng nhẹ, sản phẩm có thể sử dụng như kem lót trang điểm, giúp lớp nền bền đẹp và tự nhiên hơn.</li> <li>Công thức Cheon-hye gồm 12 loại thảo dược thượng hạng, đem lại sinh khí, nuôi dưỡng làn da trẻ trung từ sâu bên trong.</li> <li>Bảo vệ da toàn diện trước tia UV với chỉ số SPF50+ PA++++, giúp hạn chế tác hại của tia UVA và UVB – nguyên nhân gây sạm nám, lão hóa sớm.</li> <li>Hiệu ứng Sun Blur làm mịn da, giúp che phủ nhẹ lỗ chân lông, mang lại bề mặt da mịn màng như được phủ lớp filter tự nhiên.</li> <li>Dưỡng ẩm nhẹ nhàng, giúp da mềm mại, không bị khô căng khi hoạt động ngoài trời.</li> <li>Hỗ trợ nâng tông da nhẹ nhàng, giúp làn da trông tươi sáng và rạng rỡ hơn.</li> <li>Bảo vệ và hỗ trợ chống oxy hóa, giảm tác động của môi trường và ánh nắng lên làn da.</li> </ul> <h2 class=\"head-black\">Thành phần chính</h2> <p><img alt=\"\" src=\"/images/kem-chong-nang-ngua-lao-hoa-lam-min-lo-chan-long-yehwadam-silky-skin-sun-blur-spf50-pa-50ml-5-959j11.webp\" style=\"width: 1200px;\"/></p> <ul> <li>Chiết xuất bạch sâm: giúp tăng cường sức sống cho da, hỗ trợ ngừa oxy hóa và cải thiện độ đàn hồi.</li> <li>Nấm truffle trắng và kim ngân hoa: dưỡng da tăng cường trao đổi chất, hồng hào mịn màng, ngăn sự hình thành nếp nhăn</li> <li>Chiết xuất thảo mộc Yehwadam: hỗ trợ làm dịu da, tăng cường độ ẩm và bảo vệ da trước tác động môi trường.</li> <li>Bộ lọc chống nắng UV hiện đại: giúp ngăn chặn tia UVA/UVB gây hại cho da.</li> </ul> <h2 class=\"head-black\">Hướng dẫn sử dụng</h2> <ol> <li>Sử dụng ở bước cuối cùng của chu trình chăm sóc da buổi sáng.</li> <li>Lấy một lượng kem vừa đủ và chấm đều lên các điểm trên mặt (trán, má, mũi, cằm).</li> <li>Thoa đều và vỗ nhẹ để kem thẩm thấu vào da.</li> <li>Nên thoa lại sau 2–3 giờ khi hoạt động ngoài trời hoặc sau khi đổ nhiều mồ hôi để duy trì hiệu quả chống nắng.</li> </ol>",
+   "breadcrumb": [
+    {
+     "title": "Trang chủ",
+     "href": "/"
+    },
+    {
+     "title": "Sản phẩm",
+     "href": "/san-pham.html"
+    },
+    {
+     "title": "Dưỡng da",
+     "href": "/duong-da-199p.html"
+    },
+    {
+     "title": "Chống nắng",
+     "href": "/chong-nang-208p.html"
+    },
+    {
+     "title": "Kem Chống Nắng Ngừa Lão Hóa, Làm Mịn Lỗ Chân Lông Yehwadam Silky Skin Sun Blur SPF50+ PA++++ 50ml",
+     "href": "/kem-chong-nang-ngua-lao-hoa-lam-min-lo-chan-long-yehwadam-silky-skin-sun-blur-spf50-pa-50ml-78.html"
+    }
+   ],
+   "related": [
+    73,
+    72,
+    68,
+    67,
+    66
+   ]
+  },
+  "sap-chong-nang-power-long-lasting-sunscreen-stick-spf50-pa-18g-66": {
+   "name": "Sáp Chống Nắng Power Long-Lasting Sunscreen Stick Spf50+ Pa++++ (18g)",
+   "gallery": [
+    "/images/sap-chong-nang-power-long-lasting-sunscreen-stick-spf50-pa-18g-5-825j11.webp",
+    "/images/sap-chong-nang-power-long-lasting-sunscreen-stick-spf50-pa-18g-2-827j11.webp",
+    "/images/sap-chong-nang-power-long-lasting-sunscreen-stick-spf50-pa-18g-1-824j11.webp",
+    "/images/sap-chong-nang-power-long-lasting-sunscreen-stick-spf50-pa-18g-8-830j11.webp",
+    "/images/sap-chong-nang-power-long-lasting-sunscreen-stick-spf50-pa-18g-3-829j11.webp",
+    "/images/sap-chong-nang-power-long-lasting-sunscreen-stick-spf50-pa-18g-9-828j11.webp",
+    "/images/sap-chong-nang-power-long-lasting-sunscreen-stick-spf50-pa-18g-6-826j11.webp",
+    "/images/sap-chong-nang-power-long-lasting-sunscreen-stick-spf50-pa-18g-7-823j11.webp",
+    "/images/sap-chong-nang-power-long-lasting-sunscreen-stick-spf50-pa-18g-4-822j11.webp"
+   ],
+   "ratingCount": 1,
+   "code": "SP00001",
+   "origin": "",
+   "summaryHtml": "",
+   "policy": [
+    "Đổi/trả hàng trong <b>7 ngày</b>",
+    "<b>Miễn phí giao hàng</b> 24h",
+    "Cam kết <b>hàng chính hãng</b>"
+   ],
+   "html": "<div> <p style=\"text-align:center;\"><img alt=\"\" src=\"/images/sap-chong-nang-power-long-lasting-sunscreen-stick-spf50-pa-18g-8-830j11.webp\"/></p> <p style=\"text-align:center;\"><img alt=\"\" src=\"/images/sap-chong-nang-power-long-lasting-sunscreen-stick-spf50-pa-18g-3-829j11.webp\"/></p> <p style=\"text-align:center;\"><img alt=\"\" src=\"/images/sap-chong-nang-power-long-lasting-sunscreen-stick-spf50-pa-18g-9-828j11.webp\"/></p> <p style=\"text-align:center;\"><img alt=\"\" src=\"/images/sap-chong-nang-power-long-lasting-sunscreen-stick-spf50-pa-18g-2-827j11.webp\"/></p> <p style=\"text-align:center;\"><img alt=\"\" src=\"/images/sap-chong-nang-power-long-lasting-sunscreen-stick-spf50-pa-18g-6-826j11.webp\"/></p> <p style=\"text-align:center;\"><img alt=\"\" src=\"/images/sap-chong-nang-power-long-lasting-sunscreen-stick-spf50-pa-18g-5-825j11.webp\"/></p> <p style=\"text-align:center;\"><img alt=\"\" src=\"/images/sap-chong-nang-power-long-lasting-sunscreen-stick-spf50-pa-18g-1-824j11.webp\"/></p> <p style=\"text-align:center;\"><img alt=\"\" src=\"/images/sap-chong-nang-power-long-lasting-sunscreen-stick-spf50-pa-18g-7-823j11.webp\"/></p> <p style=\"text-align:center;\"><img alt=\"\" src=\"/images/sap-chong-nang-power-long-lasting-sunscreen-stick-spf50-pa-18g-4-822j11.webp\"/></p> <p><span>Sáp chống nắng giúp bảo vệ làn da mạnh mẽ khỏi tác hại của ánh nắng mặt trời. Công thức chống trôi mạnh mẽ đồng thời nuôi dưỡng làn da khỏe mạnh. Kết cấu màu da tự nhiên có thể sử dụng như kem lót trang điểm.</span></p> <h2 class=\"head-black\">Công dụng của sáp chống nắng POWER LONG-LASTING SUNSCREEN STICK</h2> <ul> <li><span>Chống nắng với chỉ số bảo vệ cao (SPF 50+, PA++++) cùng công thức chống trôi trong nước, phù hợp cho các hoạt động ngoài trời.</span></li> <li><span>Gọn nhẹ, dễ sử dụng, dễ dàng thoa lại khi cần thiết. Có thể sử dụng như </span><span>kem lót trang điểm.</span></li> <li><span>Công thức mỏng nhẹ, tươi mát, không gây cảm giác bết dính, bóng dầu </span><span>trên da.</span></li> <li><span>Thành phần bổ sung tinh dầu dưỡng da từ hoa cúc, oải hương dưỡng ẩm cho da</span></li> <li><span>Hiệu ứng làm sáng da tự nhiên đồng thời giúp ngừa lão hóa da.</span><br/> </li> </ul> <h2 class=\"head-black\">Hướng dẫn sử dụng sáp chống nắng</h2> <p><span>Sử dụng sau các bước dưỡng da và trước khi trang điểm. Lăn đều sáp lên khắp bề mặt da. Nên sử dụng 15 phút trước khi ra nắng.</span></p> </div>",
+   "breadcrumb": [
+    {
+     "title": "Trang chủ",
+     "href": "/"
+    },
+    {
+     "title": "Sản phẩm",
+     "href": "/san-pham.html"
+    },
+    {
+     "title": "Dưỡng da",
+     "href": "/duong-da-199p.html"
+    },
+    {
+     "title": "Chống nắng",
+     "href": "/chong-nang-208p.html"
+    },
+    {
+     "title": "Sáp Chống Nắng Power Long-Lasting Sunscreen Stick Spf50+ Pa++++ (18g)",
+     "href": "/sap-chong-nang-power-long-lasting-sunscreen-stick-spf50-pa-18g-66.html"
+    }
+   ],
+   "related": [
+    78,
+    73,
+    72,
+    68,
+    67
+   ]
+  },
+  "sua-rua-mat-lam-mem-min-da-jeju-aloe-fresh-soothing-foam-cleanser-150ml-70": {
+   "name": "Sữa Rửa Mặt Làm Mềm Mịn Da Jeju Aloe Fresh Soothing Foam Cleanser 150ml",
+   "gallery": [
+    "/images/sua-rua-mat-lam-mem-min-da-jeju-aloe-fresh-soothing-foam-cleanser-150ml-4-859j11.webp",
+    "/images/sua-rua-mat-lam-mem-min-da-jeju-aloe-fresh-soothing-foam-cleanser-150ml-3-860j11.webp",
+    "/images/sua-rua-mat-lam-mem-min-da-jeju-aloe-fresh-soothing-foam-cleanser-150ml-1-858j11.webp",
+    "/images/sua-rua-mat-lam-mem-min-da-jeju-aloe-fresh-soothing-foam-cleanser-150ml-5-857j11.webp",
+    "/images/sua-rua-mat-lam-mem-min-da-jeju-aloe-fresh-soothing-foam-cleanser-150ml-7-856j11.webp",
+    "/images/sua-rua-mat-lam-mem-min-da-jeju-aloe-fresh-soothing-foam-cleanser-150ml-6-855j11.webp",
+    "/images/sua-rua-mat-lam-mem-min-da-jeju-aloe-fresh-soothing-foam-cleanser-150ml-2-854j11.webp",
+    "/images/sua-rua-mat-lam-mem-min-da-jeju-aloe-fresh-soothing-foam-cleanser-150ml-8-853j11.webp"
+   ],
+   "ratingCount": 2,
+   "code": "SP00005",
+   "origin": "",
+   "summaryHtml": "",
+   "policy": [
+    "Đổi/trả hàng trong <b>7 ngày</b>",
+    "<b>Miễn phí giao hàng</b> 24h",
+    "Cam kết <b>hàng chính hãng</b>"
+   ],
+   "html": "<p style=\"text-align:center;\"><img alt=\"\" src=\"/images/sua-rua-mat-lam-mem-min-da-jeju-aloe-fresh-soothing-foam-cleanser-150ml-5-857j11.webp\"/></p> <p style=\"text-align:center;\"><img alt=\"\" src=\"/images/sua-rua-mat-lam-mem-min-da-jeju-aloe-fresh-soothing-foam-cleanser-150ml-6-855j11.webp\"/></p> <p style=\"text-align:center;\"><img alt=\"\" src=\"/images/sua-rua-mat-lam-mem-min-da-jeju-aloe-fresh-soothing-foam-cleanser-150ml-2-854j11.webp\"/></p> <p><span><strong><em>- Công dụng chính: </em></strong><em>Sữa rửa mặt Jeju Aloe cho khả năng làm sạch dịu nhẹ, đồng thời cấp ẩm mang lại cảm giác mát lạnh và êm dịu cho làn da.</em></span></p> <p><span><strong><em>- Thành phần chính:</em></strong><em> Nha đam</em></span></p> <p><span>Sữa rửa mặt trở thành bước chăm sóc quen thuộc cho làn da mỗi ngày, giúp loại bỏ những tác hại từ bên ngoài đang đeo bám trên da, làm cho lỗ chân lông thông thoáng, duy trì bề mặt da sạch khỏe. Với <em>Sữa rửa mặt Jeju Aloe Fresh Soothing Foam Cleanser</em>, nằm trong dòng sản phẩm được chiết xuất từ nha đam (của đảo Jeju, Hàn Quốc) mang lại hiệu quả làm sạch dịu nhẹ, đồng thời cấp ẩm cải thiện bề mặt da thô sần. Cho cảm giác da sạch mịn, mát mẻ sau khi được làm sạch.</span></p> <p><span>Jeju Aloe Fresh Soothing Foam Cleanser là sữa rửa mặt có kết cấu dạng gel mát, êm dịu trên da vừa làm sạch nhẹ nhàng lỗ chân lông, loại bỏ bụi bẩn đồng thời cấp ẩm làm mát da nhờ chiết xuất nha đam nổi tiếng tại đảo Jeju trong lành. Làn da được cấp ẩm, cải thiện bề mặt thô sần tránh cảm giác châm chích.</span></p> <p><img alt=\"\" src=\"/images/sua-rua-mat-lam-mem-min-da-jeju-aloe-fresh-soothing-foam-cleanser-150ml-4-859j11.webp\" style=\"width: 1200px;\"/></p> <p><span>Nếu bạn sở hữu làn da khô, da hỗn hợp thiên khô thường xuyên có cảm giác châm chích, ngứa đỏ khi rửa mặt thì Jeju Aloe Fresh Soothing Foam Cleanser sẽ giúp bạn cải thiện tình trạng đó. Sữa rửa mặt kết hợp với sản phẩm chăm sóc da cùng dòng Jeju Aloe sẽ mang lại sự mát lạnh, êm dịu và mềm mịn cho làn da cả ngày.</span></p> <h2 class=\"head-black\">Hướng dẫn sử dụng sữa rửa mặt Jeju Aloe</h2> <p><span>Lấy sản phẩm ra tay và tạo bọt kỹ. Dùng bọt mát xa đều khắp bề mặt da trong khoảng 30 giây đến 1 phút. Rửa mặt sạch với nước.</span></p>",
+   "breadcrumb": [
+    {
+     "title": "Trang chủ",
+     "href": "/"
+    },
+    {
+     "title": "Sản phẩm",
+     "href": "/san-pham.html"
+    },
+    {
+     "title": "Dưỡng da",
+     "href": "/duong-da-199p.html"
+    },
+    {
+     "title": "Làm sạch",
+     "href": "/lam-sach-206p.html"
+    },
+    {
+     "title": "Sữa rửa mặt",
+     "href": "/sua-rua-mat-211p.html"
+    },
+    {
+     "title": "Sữa Rửa Mặt Làm Mềm Mịn Da Jeju Aloe Fresh Soothing Foam Cleanser 150ml",
+     "href": "/sua-rua-mat-lam-mem-min-da-jeju-aloe-fresh-soothing-foam-cleanser-150ml-70.html"
+    }
+   ],
+   "related": [
+    71,
+    69
+   ]
+  },
+  "sua-rua-mat-lam-sach-da-rice-water-bright-cleansing-foam-300ml-71": {
+   "name": "Sữa Rửa Mặt Làm Sạch Da Rice Water Bright Cleansing Foam 300ml",
+   "gallery": [
+    "/images/sua-rua-mat-lam-sach-da-rice-water-bright-cleansing-foam-300ml-6-864j11.webp",
+    "/images/sua-rua-mat-lam-sach-da-rice-water-bright-cleansing-foam-300ml-11-873j11.webp",
+    "/images/sua-rua-mat-lam-sach-da-rice-water-bright-cleansing-foam-300ml-12-872j11.webp",
+    "/images/sua-rua-mat-lam-sach-da-rice-water-bright-cleansing-foam-300ml-1-871j11.webp",
+    "/images/sua-rua-mat-lam-sach-da-rice-water-bright-cleansing-foam-300ml-3-870j11.webp",
+    "/images/sua-rua-mat-lam-sach-da-rice-water-bright-cleansing-foam-300ml-2-869j11.webp",
+    "/images/sua-rua-mat-lam-sach-da-rice-water-bright-cleansing-foam-300ml-4-868j11.webp",
+    "/images/sua-rua-mat-lam-sach-da-rice-water-bright-cleansing-foam-300ml-5-867j11.webp",
+    "/images/sua-rua-mat-lam-sach-da-rice-water-bright-cleansing-foam-300ml-7-866j11.webp",
+    "/images/sua-rua-mat-lam-sach-da-rice-water-bright-cleansing-foam-300ml-10-865j11.webp",
+    "/images/sua-rua-mat-lam-sach-da-rice-water-bright-cleansing-foam-300ml-8-863j11.webp",
+    "/images/sua-rua-mat-lam-sach-da-rice-water-bright-cleansing-foam-300ml-9-862j11.webp",
+    "/images/sua-rua-mat-lam-sach-da-rice-water-bright-cleansing-foam-300ml-13-861j11.webp"
+   ],
+   "ratingCount": 1,
+   "code": "SP00006",
+   "origin": "",
+   "summaryHtml": "",
+   "policy": [
+    "Đổi/trả hàng trong <b>7 ngày</b>",
+    "<b>Miễn phí giao hàng</b> 24h",
+    "Cam kết <b>hàng chính hãng</b>"
+   ],
+   "html": "<p><span>Sữa Rửa Mặt Làm Sáng Da THEFACESHOP RICE WATER BRIGHT FACIAL FOAMING CLEANSER có khả năng làm sạch sâu trong lỗ chân lông, làm sạch bụi bẩn ô nhiễm trên bề mặt da. Độ ẩm được lưu giữ tối ưu sau khi rửa, giúp làn da trắng sáng và khỏe mạnh. Ngoài ra, với kết cấu dạng kem mịn, dễ tạo bọt giúp tạo cảm giác trơn láng và mềm mịn sau khi rửa mặt.</span></p> <p><span><em>Sản phẩm sữa rửa mặt thích hợp với mọi loại da.</em></span></p> <p><img alt=\"\" src=\"/images/sua-rua-mat-lam-sach-da-rice-water-bright-cleansing-foam-300ml-4-868j11.webp\" style=\"width: 1200px;\"/></p> <p><img alt=\"\" src=\"/images/sua-rua-mat-lam-sach-da-rice-water-bright-cleansing-foam-300ml-5-867j11.webp\" style=\"width: 1200px;\"/></p> <h2 class=\"head-black\">Thành phần trong sữa rửa mặt THEFACESHOP Water Bright Facial Foaming Cleanser</h2> <p><span>Trong sữa rửa mặt có chứa:</span></p> <ul> <li><span>Nước gạo</span></li> <li><span>Dầu Moringa</span></li> <li><span>Fit Protein trích xuất phong lan</span></li> <li><span>Vitamin B5 complex</span></li> </ul> <h2 class=\"head-black\">Công dụng của sữa rửa mặt trắng sáng da Water Bright Facial Foaming Cleanser</h2> <p><span>Tác dụng chính của sữa rửa mặt chiết xuất từ gạo gồm:</span></p> <ul> <li><span>Làm sạch sâu lỗ chân lông</span></li> <li><span>Dưỡng ẩm cho da</span></li> <li><span>Làm trắng sáng da</span></li> <li><span>Giúp da mềm mại và mịn màng</span></li> <li><span>Không kích ứng da</span></li> <li><span>Có mùi thơm dễ chịu, mang lại cảm giác sảng khoái</span></li> <li><span>Tác động dịu nhẹ, không làm tổn thương màng bảo vệ tự nhiên của da</span></li> </ul> <p><br/> <img alt=\"\" src=\"/images/sua-rua-mat-lam-sach-da-rice-water-bright-cleansing-foam-300ml-2-869j11.webp\" style=\"width: 1200px;\"/></p> <h2 class=\"head-black\">Hướng dẫn sử dụng Sữa rửa mặt THEFACESHOP Rice Water Bright </h2> <p><span>Để sử dụng <span>sữa rửa mặt</span> hiệu quả, bạn thực hiện các bước cơ bản sau:</span></p> <ul> <li><span><em>Bước 1:</em> Rửa tay thật sạch bằng cách sử dụng xà phòng nhẹ nhàng với nước ấm.</span></li> <li><span><em>Bước 2:</em> Nếu có trang điểm, trước khi rửa mặt, bạn nên dùng nước tẩy trang để làm sạch da mặt.</span></li> <li><span><em>Bước 3:</em> Làm ướt da mặt với nước ấm để các lỗ chân lông mở rộng, nhờ thế da bạn có thể được làm sạch sâu hơn và tránh được mụn.</span></li> <li><span><em>Bước 4:</em> Cho một lượng vừa đủ sữa rửa mặt vào lòng bàn tay, sau đó đánh đều tạo bọt và dùng ngón tay thoa đều lên mặt. Bạn nên massage mặt với chuyển động tròn trong khoảng 1 phút, từ trong ra ngoài và từ dưới lên trên.</span></li> <li><span><em>Bước 5:</em> Rửa mặt thật sạch với nước</span></li> <li><span><em>Bước 6:</em> Dùng khăn sạch nhẹ nhàng thấm khô nước trên mặt hoặc bạn có thể để mặt khô tự nhiên</span></li> </ul> <h2 class=\"head-black\"><span>Thông tin sản phẩm: </span></h2> <ul> <li>Thương hiệu: Hàn Quốc</li> <li>Sản xuất tại: Trung Quốc</li> </ul>",
+   "breadcrumb": [
+    {
+     "title": "Trang chủ",
+     "href": "/"
+    },
+    {
+     "title": "Sản phẩm",
+     "href": "/san-pham.html"
+    },
+    {
+     "title": "Dưỡng da",
+     "href": "/duong-da-199p.html"
+    },
+    {
+     "title": "Làm sạch",
+     "href": "/lam-sach-206p.html"
+    },
+    {
+     "title": "Sữa rửa mặt",
+     "href": "/sua-rua-mat-211p.html"
+    },
+    {
+     "title": "Sữa Rửa Mặt Làm Sạch Da Rice Water Bright Cleansing Foam 300ml",
+     "href": "/sua-rua-mat-lam-sach-da-rice-water-bright-cleansing-foam-300ml-71.html"
+    }
+   ],
+   "related": [
+    70,
+    69
+   ]
+  },
+  "sua-tay-trang-lam-sang-da-rice-water-bright-facial-cleansing-lotion-200ml-77": {
+   "name": "Sữa Tẩy Trang Làm Sáng Da Rice Water Bright Facial Cleansing Lotion 200Ml",
+   "gallery": [
+    "/images/sua-tay-trang-the-face-shop-lam-sang-da-rice-water-bright-facial-cleansing-lotion-200ml-3-952j11.webp",
+    "/images/sua-tay-trang-the-face-shop-lam-sang-da-rice-water-bright-facial-cleansing-lotion-200ml-1-954j11.webp",
+    "/images/sua-tay-trang-the-face-shop-lam-sang-da-rice-water-bright-facial-cleansing-lotion-200ml-2-953j11.webp"
+   ],
+   "ratingCount": 1,
+   "code": "",
+   "origin": "",
+   "summaryHtml": "",
+   "policy": [
+    "Đổi/trả hàng trong <b>7 ngày</b>",
+    "<b>Miễn phí giao hàng</b> 24h",
+    "Cam kết <b>hàng chính hãng</b>"
+   ],
+   "html": "<p><img alt=\"\" src=\"/images/sua-tay-trang-the-face-shop-lam-sang-da-rice-water-bright-facial-cleansing-lotion-200ml-1-954j11.webp\" style=\"width: 1200px;\"/></p> <p><span>Sữa tẩy trang RICE WATER BRIGHT FACIAL CLEANSING LOTION thích hợp với những khách hàng trang điểm vừa, làn da thường hoặc hỗn hợp. Kết cấu dạng sữa nhẹ nhàng làm sạch những bụi bẩn và lớp trang điểm trên bề mặt da. Ngoài ra các vitamin trong nước gạo còn giúp làm sáng da và lưu giữ độ ẩm cho da.</span></p> <h2 class=\"head-black\">Thành phần trong sữa tẩy trang RICE WATER</h2> <p><span>Chiết xuất từ nước gạo giàu vitamin giúp bổ sung độ ẩm và làm sáng mịn da.</span></p> <h2 class=\"head-black\">Hướng dẫn sử dụng sữa tẩy trang</h2> <p><span>Lấy sản phẩm và mát xa đều khắp bề mặt da theo hướng từ trong ra ngoài. Rửa mặt sạch với nước và hoàn tất quy trình làm sạch da với bước sữa rửa mặt.</span></p> <h2 class=\"head-black\"><span>Thông tin sản phẩm: </span></h2> <p>Thương hiệu: Hàn Quốc</p> <p>Sản xuất tại: Trung Quốc</p> <p><em>Trung Quốc được chọn làm quốc gia thứ 3 chuyên gia công mỹ phẩm/ quần áo vì chi phí nhân công rẻ, dẫn tới chi phí đóng gói rẻ. Nhờ đó, khách hàng có cơ hội tận hưởng trọn chất lượng sản phẩm so với giá tiền. </em></p> <p><em>Quy trình đóng gói này được THEFACESHOP kiểm soát nghiêm ngặt bởi nhãn hàng, với thành phần đến từ các quốc gia như Hàn Quốc, Trung Quốc chỉ đảm trách đóng gói sản phẩm, không quyết định thành phần, chất lượng sản phẩm này. </em></p>",
+   "breadcrumb": [
+    {
+     "title": "Trang chủ",
+     "href": "/"
+    },
+    {
+     "title": "Sản phẩm",
+     "href": "/san-pham.html"
+    },
+    {
+     "title": "Dưỡng da",
+     "href": "/duong-da-199p.html"
+    },
+    {
+     "title": "Làm sạch",
+     "href": "/lam-sach-206p.html"
+    },
+    {
+     "title": "Tẩy trang da mặt",
+     "href": "/tay-trang-da-mat-212p.html"
+    },
+    {
+     "title": "Sữa Tẩy Trang Làm Sáng Da Rice Water Bright Facial Cleansing Lotion 200Ml",
+     "href": "/sua-tay-trang-lam-sang-da-rice-water-bright-facial-cleansing-lotion-200ml-77.html"
+    }
+   ],
+   "related": []
+  },
+  "tinh-chat-chong-nang-thuan-chay-ngua-lao-hoa-the-therapy-vegan-moisturizing-sun-serum-spf50-pa-72": {
+   "name": "Tinh Chất Chống Nắng Thuần Chay Ngừa Lão Hóa The Therapy Vegan Moisturizing Sun Serum Spf50+ Pa++++",
+   "gallery": [
+    "/images/tinh-chat-chong-nang-thuan-chay-ngua-lao-hoa-the-therapy-vegan-moisturizing-sun-serum-spf50-pa-9-875j11.webp",
+    "/images/tinh-chat-chong-nang-thuan-chay-ngua-lao-hoa-the-therapy-vegan-moisturizing-sun-serum-spf50-pa-3-884j11.webp",
+    "/images/tinh-chat-chong-nang-thuan-chay-ngua-lao-hoa-the-therapy-vegan-moisturizing-sun-serum-spf50-pa-1-883j11.webp",
+    "/images/tinh-chat-chong-nang-thuan-chay-ngua-lao-hoa-the-therapy-vegan-moisturizing-sun-serum-spf50-pa-2-882j11.webp",
+    "/images/tinh-chat-chong-nang-thuan-chay-ngua-lao-hoa-the-therapy-vegan-moisturizing-sun-serum-spf50-pa-8-881j11.webp",
+    "/images/tinh-chat-chong-nang-thuan-chay-ngua-lao-hoa-the-therapy-vegan-moisturizing-sun-serum-spf50-pa-4-880j11.webp",
+    "/images/tinh-chat-chong-nang-thuan-chay-ngua-lao-hoa-the-therapy-vegan-moisturizing-sun-serum-spf50-pa-5-879j11.webp",
+    "/images/tinh-chat-chong-nang-thuan-chay-ngua-lao-hoa-the-therapy-vegan-moisturizing-sun-serum-spf50-pa-6-878j11.webp",
+    "/images/tinh-chat-chong-nang-thuan-chay-ngua-lao-hoa-the-therapy-vegan-moisturizing-sun-serum-spf50-pa-7-877j11.webp",
+    "/images/tinh-chat-chong-nang-thuan-chay-ngua-lao-hoa-the-therapy-vegan-moisturizing-sun-serum-spf50-pa-10-876j11.webp",
+    "/images/tinh-chat-chong-nang-thuan-chay-ngua-lao-hoa-the-therapy-vegan-moisturizing-sun-serum-spf50-pa-11-874j11.webp"
+   ],
+   "ratingCount": 2,
+   "code": "SP00007",
+   "origin": "",
+   "summaryHtml": "<ul> <li><span><b>Công dụng chính:</b> Bảo vệ da khỏi tia cực tím mạnh mẽ, bổ sung ẩm và duy trì hàng rào ẩm tự nhiên giúp da tránh khỏi khói bụi, tác nhân gây hại từ môi trường.</span></li> <li><span><b>Thành phần chính: </b>Chiết xuất cỏ xạ hương, hoa tuyết nhung, hoa búp lệ</span></li> <li><span><b>Loại da phù hợp: </b>Mọi loại da, đặc biệt là da có dấu hiệu lão hóa, nhạy cảm.</span></li> <li><b><span>Dòng chống nắng:</span> </b>Kem chống nắng hóa học</li> </ul>",
+   "policy": [
+    "Đổi/trả hàng trong <b>7 ngày</b>",
+    "<b>Miễn phí giao hàng</b> 24h",
+    "Cam kết <b>hàng chính hãng</b>"
+   ],
+   "html": "<p style=\"text-align:center;\"><img alt=\"\" src=\"/images/tinh-chat-chong-nang-thuan-chay-ngua-lao-hoa-the-therapy-vegan-moisturizing-sun-serum-spf50-pa-3-884j11.webp\"/></p> <p style=\"text-align:center;\"><img alt=\"\" src=\"/images/tinh-chat-chong-nang-thuan-chay-ngua-lao-hoa-the-therapy-vegan-moisturizing-sun-serum-spf50-pa-8-881j11.webp\"/></p> <p style=\"text-align:center;\"><img alt=\"\" src=\"/images/tinh-chat-chong-nang-thuan-chay-ngua-lao-hoa-the-therapy-vegan-moisturizing-sun-serum-spf50-pa-5-879j11.webp\"/></p> <p style=\"text-align:center;\"><img alt=\"\" src=\"/images/tinh-chat-chong-nang-thuan-chay-ngua-lao-hoa-the-therapy-vegan-moisturizing-sun-serum-spf50-pa-6-878j11.webp\"/></p> <p style=\"text-align:center;\"><img alt=\"\" src=\"/images/tinh-chat-chong-nang-thuan-chay-ngua-lao-hoa-the-therapy-vegan-moisturizing-sun-serum-spf50-pa-9-875j11.webp\"/></p> <ul> <li><span><b>Công dụng chính:</b> Bảo vệ da khỏi tia cực tím mạnh mẽ, bổ sung ẩm và duy trì hàng rào ẩm tự nhiên giúp da tránh khỏi khói bụi, tác nhân gây hại từ môi trường.</span></li> <li><span><b>Thành phần chính: </b>Chiết xuất cỏ xạ hương, hoa tuyết nhung, hoa búp lệ</span></li> <li><span><b>Loại da phù hợp: </b>Mọi loại da, đặc biệt là da có dấu hiệu lão hóa, nhạy cảm.</span></li> <li><b><span>Dòng chống nắng:</span> </b>Kem chống nắng hóa học</li> </ul> <p><span>The Therapy Vegan Moisturizing Sun Serum được chứng nhận Cosmos Châu Âu với bảng thành phần sạch, an toàn, thân thiện với làn da. Chất kem mỏng nhẹ, tạo một lớp nền dưỡng vừa chống nắng, vừa cấp ẩm vượt trội, chăm sóc làn da hoàn hảo. Đặc biệt không để lại cảm giác nặng nề và mùi hương khó chịu khi apply lên da.</span></p> <p><span>Dòng huyết thanh chống nắng của The Therapy hướng theo mục tiêu chăm sóc da “Clean Beauty”. Chuẩn chỉnh trong thành phần, kết cấu nhưng cũng hướng đến vẻ đẹp bền vững, bảo vệ môi trường và cân bằng với thiên nhiên.</span></p> <p><span>THE FACE SHOP tâm niệm mỗi sản phẩm của thương hiệu đều mang một ý nghĩa đặc biệt, không chỉ giải quyết vấn đề về da mà còn mang tính nhân văn. Chú trọng vào công cuộc chăm sóc da lâu dài, bảo vệ vẻ đẹp vững chãi cho làn da theo thời gian.</span></p> <h2 class=\"head-black\">Thành phần chính</h2> <p><span>- Chiết xuất cỏ xạ hương: Có công dụng tăng cường hệ miễn dịch cho làn da khỏe khoắn.</span></p> <p><span>- Hoa tuyết nhung: Đẩy lùi dấu hiệu lão hóa, bảo vệ da khỏi tia cực tím và tăng cường độ đàn hồi, săn chắc.</span></p> <p><span>- Hoa búp lệ: Tăng cường khả năng chống nắng, bổ sung độ ẩm cần thiết giúp da luôn căng mịn, tràn đầy sức sống.</span></p> <h2 class=\"head-black\">Ưu điểm nổi bật</h2> <p><span>- Chỉ số chống nắng cao, bảo vệ da khỏi tia cực tím, khói bụi, ô nhiễm từ môi trường.</span></p> <p><span>- Cấp ẩm, cân bằng lượng nước, ẩm cần thiết giúp da luôn khỏe khoắn, tràn đầy sức sống.</span></p> <p><span>- Cải thiện nếp nhắn, vết chân chim hình thành trên da.</span></p> <p><span>- Kết cấu tinh chất chống nắng mỏng nhẹ dễ tán, thẩm thấu nhanh không để lại vệt trắng.</span></p> <p><span>- Sản phẩm được chứng nhận thuần chay an toàn, không chứa 24 thành phần gây hại cho da.</span></p> <p><span><b>Hướng dẫn sử dụng</b></span></p> <p><span>Cho một lượng tinh chất chống nắng The Therapy Vegan Moisturizing Sun Serum thoa đều lên da và vỗ nhẹ nhàng để da được bảo vệ tốt.</span></p>",
+   "breadcrumb": [
+    {
+     "title": "Trang chủ",
+     "href": "/"
+    },
+    {
+     "title": "Sản phẩm",
+     "href": "/san-pham.html"
+    },
+    {
+     "title": "Dưỡng da",
+     "href": "/duong-da-199p.html"
+    },
+    {
+     "title": "Chống nắng",
+     "href": "/chong-nang-208p.html"
+    },
+    {
+     "title": "Tinh Chất Chống Nắng Thuần Chay Ngừa Lão Hóa The Therapy Vegan Moisturizing Sun Serum Spf50+ Pa++++",
+     "href": "/tinh-chat-chong-nang-thuan-chay-ngua-lao-hoa-the-therapy-vegan-moisturizing-sun-serum-spf50-pa-72.html"
+    }
+   ],
+   "related": [
+    78,
+    73,
+    68,
+    67,
+    66
+   ]
+  },
+  "xit-khoang-dr-belmeur-khoe-da-mun-clarifying-soothing-mist-100ml-76": {
+   "name": "Xịt khoáng Dr.Belmeur Khỏe Da Mụn Clarifying Soothing Mist 100ml",
+   "gallery": [
+    "/images/xit-khoang-drbelmeur-khoe-da-mun-clarifying-soothing-mist-100ml-3-948j11.webp",
+    "/images/xit-khoang-drbelmeur-khoe-da-mun-clarifying-soothing-mist-100ml-2-951j11.webp",
+    "/images/xit-khoang-drbelmeur-khoe-da-mun-clarifying-soothing-mist-100ml-5-947j11.webp",
+    "/images/xit-khoang-drbelmeur-khoe-da-mun-clarifying-soothing-mist-100ml-1-950j11.webp",
+    "/images/xit-khoang-drbelmeur-khoe-da-mun-clarifying-soothing-mist-100ml-6-949j11.webp",
+    "/images/xit-khoang-drbelmeur-khoe-da-mun-clarifying-soothing-mist-100ml-4-946j11.webp",
+    "/images/xit-khoang-drbelmeur-khoe-da-mun-clarifying-soothing-mist-100ml-8-945j11.webp",
+    "/images/xit-khoang-drbelmeur-khoe-da-mun-clarifying-soothing-mist-100ml-7-944j11.webp"
+   ],
+   "ratingCount": 2,
+   "code": "",
+   "origin": "",
+   "summaryHtml": "",
+   "policy": [
+    "Đổi/trả hàng trong <b>7 ngày</b>",
+    "<b>Miễn phí giao hàng</b> 24h",
+    "Cam kết <b>hàng chính hãng</b>"
+   ],
+   "html": "<p style=\"text-align:center;\"><img alt=\"\" src=\"/images/xit-khoang-drbelmeur-khoe-da-mun-clarifying-soothing-mist-100ml-5-947j11.webp\"/></p> <p style=\"text-align:center;\"><img alt=\"\" src=\"/images/xit-khoang-drbelmeur-khoe-da-mun-clarifying-soothing-mist-100ml-4-946j11.webp\"/></p> <h2 class=\"head-black\">Công dụng chính</h2> <p><span>Xịt khoáng Dr Belmeur Clarifying Soothing Mist Là sản phẩm thuộc dòng dược mỹ phẩm được nghiên cứu và chiết xuất do tiến sĩ BELMEUR thực hiện, đây là dòng sản phẩm chuyên dùng cho da bị tình trạng Mụn / Nhạy cảm đã được kiểm nghiệm an toàn cho da.</span></p> <p><span>- Làm mát da tức thì giúp giải nhiệt cho làn da trước tác động của môi trường.</span></p> <p><span>- Bổ sung độ ẩm, cân bằng lượng dầu và nước, cho da luôn mềm mịn và căng tràn sức sống.</span></p> <p><span>- Giúp giảm mụn do ảnh hưởng từ môi trường, giúp làn da nhạy cảm của bạn trở nên khỏe khoắn sáng mịn hơn.</span></p> <p><span>- Khả năng giúp làm giảm sưng ngăn tình trạng tái mụn, nâng cao sức đề kháng cho da tổn thương.</span></p> <p><span><b>HƯỚNG DẪN SỬ DỤNG: </b></span></p> <p><img alt=\"\" src=\"/images/xit-khoang-drbelmeur-khoe-da-mun-clarifying-soothing-mist-100ml-7-944j11.webp\" style=\"width: 1200px;\"/></p> <p><span>- Để cách xa mặt 15cm - 20cm, nhắm mắt và xịt đều khắp bề mặt da.</span></p> <p><span>- Có thể sử dụng bất kỳ thời gian nào trong ngày, khi làn da cảm thấy mệt mỏi, cần phục hồi.</span></p> <p><span>- Có thể sử dụng trước và sau khi trang điểm.</span></p>",
+   "breadcrumb": [
+    {
+     "title": "Trang chủ",
+     "href": "/"
+    },
+    {
+     "title": "Sản phẩm",
+     "href": "/san-pham.html"
+    },
+    {
+     "title": "Dưỡng da",
+     "href": "/duong-da-199p.html"
+    },
+    {
+     "title": "Dưỡng da mặt",
+     "href": "/duong-da-mat-205p.html"
+    },
+    {
+     "title": "Xịt khoáng",
+     "href": "/xit-khoang-215p.html"
+    },
+    {
+     "title": "Xịt khoáng Dr.Belmeur Khỏe Da Mụn Clarifying Soothing Mist 100ml",
+     "href": "/xit-khoang-dr-belmeur-khoe-da-mun-clarifying-soothing-mist-100ml-76.html"
+    }
+   ],
+   "related": []
+  }
+ }
+}
