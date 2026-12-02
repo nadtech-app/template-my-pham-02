@@ -7,9 +7,7 @@ const mapUrl = `https://www.google.com/maps/search/?api=1&query=${c.lat}%2C${c.l
 
 export function FacebookIcon({ className }: { className?: string }) {
   return (
-    <svg viewBox="0 0 24 24" fill="currentColor" className={className} aria-hidden>
-      <path d="M14 8V6.2c0-.8.2-1.2 1.4-1.2H17V2h-2.6C11.3 2 10 3.6 10 6.1V8H8v3h2v11h4V11h2.7l.3-3h-3z" />
-    </svg>
+    <i className={`fa-brands fa-facebook-f ${className}`} aria-hidden="true" />
   );
 }
 
